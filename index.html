@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aaradhya Turns ONE 🎂 | A Year of Pure Magic</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- AOS (Animate On Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Swiper.js -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- Progress Bar -->
+<div id="progress-bar"></div>
+
+<!-- Floating Sparkles -->
+<div class="sparkle-container" id="sparkle-container"></div>
+
+<!-- Floating Nav -->
+<nav id="nav">
+  <a href="#hero">🏠 Home</a>
+  <a href="#birth">👶 Birth</a>
+  <a href="#timeline">📅 Journey</a>
+  <a href="#blessings">💌 Blessings</a>
+  <a href="#invite">🎉 Invite</a>
+</nav>
+
+<!-- Music Toggle -->
+<button id="music-btn" title="Toggle music" onclick="toggleMusic()">🎵</button>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<!-- RSVP Modal -->
+<div class="modal-overlay" id="rsvp-modal">
+  <div class="modal modal--form">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="modal-content">
+      <iframe
+        src="https://docs.google.com/forms/d/e/1FAIpQLSd7I0PypsnWdd6PCaXtGtNIV5o4Q_aetHERGmzF3zOD67FrLQ/viewform?embedded=true"
+        width="100%"
+        height="520"
+        frameborder="0"
+        marginheight="0"
+        marginwidth="0"
+        style="display:block; border-radius: 12px;"
+      >Loading…</iframe>
+    </div>
+  </div>
+</div>
+
+<!-- ==============================
+     SECTION 1: HERO
+============================== -->
+<section id="hero">
+  <!-- Balloons -->
+  <div class="balloon-layer" id="balloon-layer"></div>
+  <!-- Floating Hearts -->
+  <div class="hero-hearts" id="hero-hearts"></div>
+
+  <div class="hero-inner">
+    <div class="hero-badge">✨ May 7, 2025 — May 7, 2026 ✨</div>
+    <h1 class="hero-title">She Turns ONE 🎂</h1>
+    <h2 class="hero-subtitle">
+      <span class="hero-name">Aaradhya Raj</span>
+      A Beautiful Journey Around the Sun
+    </h2>
+    <button class="hero-btn" onclick="document.getElementById('birth').scrollIntoView({behavior:'smooth'})">
+      ✨ Start the Journey
+    </button>
+    <p class="hero-date">MAY 7, 2026</p>
+  </div>
+</section>
+
+<!-- ==============================
+     SECTION 2: BIRTH STORY
+============================== -->
+<section id="birth">
+  <div class="birth-inner">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-label">👶 The Beginning</span>
+      <h2 class="section-title">May 7, 2025</h2>
+      <p class="section-desc">The day our world stopped, and everything beautiful began.</p>
+    </div>
+
+    <!-- Swiper Carousel -->
+    <div class="swiper birth-swiper" data-aos="fade-up" data-aos-delay="100">
+      <div class="swiper-wrapper">
+
+        <div class="swiper-slide">
+          <div class="birth-slide">
+            <img src="img/img-p (4).jpeg" alt="Aaradhya's first moments" />
+          </div>
+          <div class="birth-overlay">
+            <p>"Before the world woke up, she was already on her way to us…"</p>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="birth-slide">
+            <img src="img/img-p (1).jpeg" alt="Newborn Aaradhya" />
+          </div>
+          <div class="birth-overlay">
+            <p>"Every second of waiting had been worth this one, perfect moment."</p>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="birth-slide">
+            <img src="img/img-p (8).jpeg" alt="Aaradhya — Her First Breath" />
+          </div>
+          <div class="birth-overlay">
+            <p>"She cried. We cried. The whole room cried. And nothing was ever the same."</p>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="birth-slide">
+            <img src="img/img-p (2).jpeg" alt="Mama's Arms — The Safest Place" />
+          </div>
+          <div class="birth-overlay">
+            <p>"She was finally here. She was finally home."</p>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="birth-slide">
+            <img src="img/img-p (5).jpeg" alt="Our Family — Made Whole" />
+          </div>
+          <div class="birth-overlay">
+            <p>"We were no longer two. We became forever three — a family, complete."</p>
+          </div>
+        </div>
+
+
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <!-- Cinematic Birth Story -->
+    <div class="birth-story-text" data-aos="fade-up" data-aos-delay="200">
+      <p class="birth-quote">"She arrived like the first rain of summer — unexpected in her beauty, and washing everything clean."</p>
+
+      <p>
+        May 7, 2025. A Wednesday. The kind of morning that begins like any other — tea kettles, birdsong, the city stirring slowly into life — and then, without warning, shatters into something so extraordinary that you will spend the rest of your days trying to describe it and always falling short.
+      </p>
+      <br/>
+      <p>
+        The hospital corridors smelled of antiseptic and anticipation. Clocks moved strangely that morning — sometimes too slowly, each second stretching into a quiet eternity, and then suddenly too fast, the world rushing forward before anyone was ready. Mama had been so brave. Quietly, steadily, impossibly brave — the way only mothers can be, carrying both the weight and the wonder of what was about to happen.
+      </p>
+      <br/>
+      <p>
+        And then — she arrived.
+      </p>
+      <br/>
+      <p>
+        <em>Aaradhya Raj.</em>
+      </p>
+      <br/>
+      <p>
+        Three kilograms of the purest thing we had ever held. She came into this world not with a roar, but with a cry that cut clean through the air and straight into the chambers of every heart in that room. Papa's hands, which had been steady through so much of life, trembled. Nani Ji pressed her palms together and whispered something ancient and grateful under her breath. The nurses smiled the way people smile when they have witnessed something holy — and they had.
+      </p>
+      <br/>
+      <p>
+        She was placed into Mama's arms, and the universe rearranged itself quietly. There was a before. There was now an after. And in between, those first seconds — her wrinkled perfection, her impossible fingers, the way she turned her tiny face toward warmth as if she already knew, instinctively, where love lived — that was the moment that made all of it real.
+      </p>
+      <br/>
+      <p>
+        We had read the books. We had painted the room. We had folded the onesies and assembled the cot and made all the practical, sensible preparations that people make when they know a life is coming. But no book had told us about <em>this</em> — this absolute, terrifying, overwhelming flood of love that has no ceiling, no edge, no shore. This love that does not ask your permission before it rewrites everything you thought you knew about yourself.
+      </p>
+      <br/>
+      <p>
+        Outside the window, a May sky hung golden and wide, as if even the weather understood that something irreversible had just occurred. A sparrow landed on the ledge and tilted its head, curious. Somewhere in the city, thousands of ordinary things were happening — traffic, arguments, lunch orders, forgotten umbrellas — and none of it knew, none of it could have known, that in a small hospital room on the fourth floor, a girl named Aaradhya Raj had just taken her first breath and quietly, irrevocably, become the most important thing in the world.
+      </p>
+      <br/>
+      <p>
+        We counted her fingers. Ten. Her toes. Ten. Her eyelashes, impossibly long even then, resting on her cheeks like small, dark feathers. We memorized her the way you memorize a poem you love — not deliberately, but helplessly, because some things simply lodge themselves inside you and refuse to leave.
+      </p>
+      <br/>
+      <p>
+        Welcome to the world, Aaradhya. You were worth every single second of waiting. You are already the most extraordinary story we will ever have the privilege of telling.
+      </p>
+      <br/>
+      <p style="text-align:center; font-family:'Pacifico',cursive; font-size:1.2rem; color:var(--pink-deep);">
+        — With our whole hearts, Mama &amp; Papa 🌸
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     SECTION 3: MONTHLY TIMELINE
+============================== -->
+<section id="timeline">
+  <div class="section-head" data-aos="fade-up">
+    <span class="section-label">📅 Month by Month</span>
+    <h2 class="section-title">12 Months of Magic</h2>
+    <p class="section-desc">From the first blink to the first step — every moment, a miracle.</p>
+  </div>
+
+  <div class="timeline-grid" id="timeline-grid">
+    <!-- Cards are injected by JS -->
+  </div>
+</section>
+
+<!-- ==============================
+     SECTION 4: BLESSINGS WALL
+============================== -->
+<section id="blessings">
+  <div class="blessings-inner">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-label">💌 With Love</span>
+      <h2 class="section-title">Blessings Wall</h2>
+      <p class="section-desc">Leave a wish for our little princess — she'll read these when she grows up 🌸</p>
+    </div>
+
+    <!-- Blessing Form -->
+    <div class="blessing-form" data-aos="fade-up">
+      <div class="form-row">
+        <div class="form-group">
+          <label>YOUR NAME</label>
+          <input id="bl-name" type="text" placeholder="e.g., Priya Auntie" />
+        </div>
+        <div class="form-group">
+          <label>RELATIONSHIP</label>
+          <input id="bl-rel" type="text" placeholder="e.g., Family Friend" />
+        </div>
+      </div>
+      <div class="form-group" style="margin-bottom:1rem;">
+        <label>CHOOSE AN EMOJI 💕</label>
+        <div class="emoji-row" id="emoji-row">
+          <span class="emoji-btn selected" data-emoji="🌸">🌸</span>
+          <span class="emoji-btn" data-emoji="💕">💕</span>
+          <span class="emoji-btn" data-emoji="🌈">🌈</span>
+          <span class="emoji-btn" data-emoji="⭐">⭐</span>
+          <span class="emoji-btn" data-emoji="🎀">🎀</span>
+          <span class="emoji-btn" data-emoji="🦋">🦋</span>
+          <span class="emoji-btn" data-emoji="🍀">🍀</span>
+          <span class="emoji-btn" data-emoji="🌙">🌙</span>
+        </div>
+      </div>
+      <div class="form-group" style="margin-bottom:1.2rem;">
+        <label>YOUR BLESSING</label>
+        <textarea id="bl-msg" rows="3" placeholder="Write your heartfelt wish for Aaradhya… (e.g., May your laughter always light up every room you walk into 🌟)"></textarea>
+      </div>
+      <button class="send-btn" onclick="sendBlessing()">
+        💌 Send Blessings
+      </button>
+    </div>
+
+    <!-- Blessings Wall -->
+    <div class="blessings-wall" id="blessings-wall">
+      <p class="no-blessings" id="no-blessings">
+        Be the first to leave a blessing for Aaradhya! 🌸
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ==============================
+     SECTION 5: INVITATION
+============================== -->
+<section id="invite">
+  <div class="invite-inner">
+    <div class="section-head" data-aos="fade-up">
+      <span class="section-label">🎉 You're Invited</span>
+      <h2 class="section-title">Let's Celebrate Together!</h2>
+    </div>
+
+    <div class="invite-card" data-aos="zoom-in">
+      <span class="invite-crown">👑</span>
+      <h3 class="invite-heading">Aaradhya's 1st Birthday</h3>
+      <p class="invite-sub">Join Rohit &amp; Anjali for a magical evening of love, laughter, and celebration!</p>
+
+      <div class="invite-details">
+        <div class="detail-item">
+          <span class="detail-icon">📅</span>
+          <div>
+            <div class="detail-label">Date</div>
+            <div class="detail-val">Thursday, May 7, 2026</div>
+          </div>
+        </div>
+        <div class="detail-item">
+          <span class="detail-icon">🕗</span>
+          <div>
+            <div class="detail-label">Time</div>
+            <div class="detail-val">8:00 PM onwards</div>
+          </div>
+        </div>
+        <div class="detail-item">
+          <span class="detail-icon">👨‍👩‍👧</span>
+          <div>
+            <div class="detail-label">Hosted By</div>
+            <div class="detail-val">Rohit &amp; Anjali (Aaradhya's Parents) 💕</div>
+          </div>
+        </div>
+        <div class="detail-item">
+          <span class="detail-icon">📍</span>
+          <div>
+            <div class="detail-label">Venue</div>
+            <div class="detail-val">Dhelwan, Mithapur Bypass<br/>Near Patna Junction, Patna</div>
+          </div>
+        </div>
+        <div class="detail-item">
+          <span class="detail-icon">👗</span>
+          <div>
+            <div class="detail-label">Dress Code</div>
+            <div class="detail-val">Come as you are — all are welcome! 🎉</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="invite-btns">
+        <button class="rsvp-btn" onclick="openModal()">💌 RSVP Now</button>
+        <a href="https://maps.google.com/?q=Dhelwan+Mithapur+Bypass+Near+Patna+Junction+Patna+Bihar" target="_blank">
+          <button class="maps-btn">🗺️ View on Maps</button>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Aaradhya Raj 🎀</div>
+  <p>Made with <span class="heart">♥</span> for our little princess · May 7, 2025 — May 7, 2026</p>
+  <p style="margin-top:0.4rem; font-size:0.75rem; opacity:0.6;">One year of pure, unfiltered love.</p>
+</footer>
+
+<!-- ==============================
+     JAVASCRIPT
+============================== -->
+<script src="script.js"></script>
+
+</body>
+</html>
